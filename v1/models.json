@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-20T09:17:07Z",
+  "generatedAt": "2026-11-24T21:17:08Z",
   "source": "litellm + overrides",
   "models": {
     "claude-3-7-sonnet": {
@@ -759,6 +759,13 @@
       "cacheCreationPerMillion": 12.5,
       "cacheReadPerMillion": 1
     },
+    "gpt-6-astra-healthcare": {
+      "displayName": "GPT-6-astra-healthcare",
+      "inputPerMillion": 10,
+      "outputPerMillion": 50,
+      "cacheCreationPerMillion": 10,
+      "cacheReadPerMillion": 1
+    },
     "gpt-6-astra-law": {
       "displayName": "GPT-6-astra-law",
       "inputPerMillion": 10,
@@ -801,6 +808,13 @@
       "cacheCreationPerMillion": 2.5,
       "cacheReadPerMillion": 0.1
     },
+    "gpt-6.1-sol-healthcare": {
+      "displayName": "GPT-6.1-sol-healthcare",
+      "inputPerMillion": 2,
+      "outputPerMillion": 10,
+      "cacheCreationPerMillion": 2,
+      "cacheReadPerMillion": 0.1
+    },
     "gpt-6.1-terra": {
       "displayName": "GPT-6.1-terra",
       "inputPerMillion": 1,
@@ -815,6 +829,13 @@
       "cacheCreationPerMillion": 10,
       "cacheReadPerMillion": 0.4
     },
+    "gpt-6.2-astra-healthcare": {
+      "displayName": "GPT-6.2-astra-healthcare",
+      "inputPerMillion": 8,
+      "outputPerMillion": 40,
+      "cacheCreationPerMillion": 10,
+      "cacheReadPerMillion": 0.4
+    },
     "gpt-6.2-astra-law": {
       "displayName": "GPT-6.2-astra-law",
       "inputPerMillion": 8,
@@ -824,6 +845,13 @@
     },
     "gpt-6.2-sol": {
       "displayName": "GPT-6.2-sol",
+      "inputPerMillion": 2,
+      "outputPerMillion": 10,
+      "cacheCreationPerMillion": 2.5,
+      "cacheReadPerMillion": 0.1
+    },
+    "gpt-6.2-sol-healthcare": {
+      "displayName": "GPT-6.2-sol-healthcare",
       "inputPerMillion": 2,
       "outputPerMillion": 10,
       "cacheCreationPerMillion": 2.5,
