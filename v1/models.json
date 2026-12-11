@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T15:17:09Z",
+  "generatedAt": "2026-12-11T21:17:07Z",
   "source": "litellm + overrides",
   "models": {
     "claude-3-7-sonnet": {
@@ -856,6 +856,13 @@
       "outputPerMillion": 10,
       "cacheCreationPerMillion": 2.5,
       "cacheReadPerMillion": 0.1
+    },
+    "gpt-6.3-astra": {
+      "displayName": "GPT-6.3-astra",
+      "inputPerMillion": 8,
+      "outputPerMillion": 40,
+      "cacheCreationPerMillion": 10,
+      "cacheReadPerMillion": 0.4
     },
     "o1": {
       "displayName": "O1",
